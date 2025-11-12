@@ -3,3 +3,5 @@
 - Nicolas Texier -> https://github.com/seekode/b2-poo1.git
 
 # Codes apprenants
+
+- Jérémy BYRDY--CHERON -> https://github.com/JeremyByrdyCheron/pendu.git
